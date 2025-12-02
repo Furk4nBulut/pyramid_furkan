@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyramid_furkan"
+version = "0.0.2"
+authors = [
+  { name="Furkan Bulut", email="furkanbtng@gmail.com" },
+]
+description = "A simple pyramid package"
+readme = "README.md"
+requires-python = ">=3.7"
+keywords = ["pyramid", "packaging", "tutorial", "furkan_bulut"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/Furk4nBulut/pyramid_furkan"
+Source = "https://github.com/Furk4nBulut/pyramid_furkan"
+Tracker = "https://github.com/Furk4nBulut/pyramid_furkan/issues"
